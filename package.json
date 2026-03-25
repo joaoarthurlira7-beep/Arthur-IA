@@ -1,0 +1,32 @@
+{
+  "name": "arthur-ia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+
+  "type": "module",
+
+  "scripts": {
+    "start": "node server.js"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joaoarthurlira7-beep/Arthur-IA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+
+  "bugs": {
+    "url": "https://github.com/joaoarthurlira7-beep/Arthur-IA/issues"
+  },
+  "homepage": "https://github.com/joaoarthurlira7-beep/Arthur-IA#readme",
+
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2"
+  }
+}
